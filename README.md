@@ -7,7 +7,7 @@ Nama: Putri Adelia Suwono**
 Aplikasi ini adalah sistem katalog produk yang memungkinkan pengguna untuk mengelola draft produk. Aplikasi dibangun menggunakan Flutter dengan arsitektur yang rapi (Model-View-Service).
 
 # 1. Clone repository
-git clone https://github.com/USERNAME/tugas_pbm_pr.git
+git clone https://github.com/Putriadelss/Tugas_PBM_Pr.git
 
 # 2. Masuk ke folder proyek
 cd tugas_pbm_pr
@@ -18,7 +18,6 @@ flutter pub get
 # 4. Jalankan aplikasi
 flutter run -d chrome
 
-**screenshot aplikasi**
 <img width="634" height="937" alt="screenshot_home" src="https://github.com/user-attachments/assets/06289b2c-fefe-45dc-9546-94c7ef53289e" />
 <img width="713" height="933" alt="screenshot_login" src="https://github.com/user-attachments/assets/be7dfffd-1e9e-45a4-b6a8-095e8e88587a" />
 <img width="637" height="938" alt="screenshot_profile" src="https://github.com/user-attachments/assets/db6f7b02-227d-4f35-ae67-eb1f0bf54569" />
