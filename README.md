@@ -17,7 +17,6 @@ flutter pub get
 
 # 4. Jalankan aplikasi
 flutter run -d chrome
-## Getting Started
 
 **screenshot aplikasi**
 <img width="634" height="937" alt="screenshot_home" src="https://github.com/user-attachments/assets/06289b2c-fefe-45dc-9546-94c7ef53289e" />
